@@ -1,0 +1,11 @@
+Issue,Count
+Raw order rows,340249
+Exact duplicate rows,1133
+Extra rows from repeated order IDs,3702
+Rows with repeated order IDs,7404
+UTC timestamp rows,102224
+Test order rows,917
+Cancelled order rows,8793
+Refund rows,10128
+Delivered rows,321328
+Rows with missing delivered_minutes,18921

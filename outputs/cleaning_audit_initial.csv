@@ -1,0 +1,10 @@
+Metric,Count
+Raw rows,340249
+Exact duplicate rows,1133
+Repeated order IDs,7404
+Extra rows from repeated IDs,3702
+UTC timestamp rows,102224
+Missing promo codes,280899
+Missing delivery duration,18921
+Test order rows,917
+Repeated IDs with potential conflicts,0
