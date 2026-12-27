@@ -4,11 +4,25 @@
 
 ### Evaluating the Impact of Free Delivery on Customer Conversion, Order Growth & Contribution Margin
 
-\<p>   \<a href="[https://zippto-night-owl-analysis-26.streamlit.app/](https://zippto-night-owl-analysis-26.streamlit.app/)">     \<img src="[https://img.shields.io/badge/🚀\_Live_Dashboard-Open_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/🚀_Live_Dashboard-Open_App-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" alt="Live Dashboard"/>   \</a> \</p>
+\<a href="[https://zippto-night-owl-analysis-26.streamlit.app/](https://zippto-night-owl-analysis-26.streamlit.app/)">
+&#x20; \<img src="[https://img.shields.io/badge/🚀\_LIVE_DASHBOARD-Open_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/🚀_LIVE_DASHBOARD-Open_App-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" alt="Live Dashboard"/>
+\</a>
 
-\<p>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge\&logo=scipy\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge\&logo=plotly\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Git%20%26%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Git%20%26%20GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</p>
+\<br/>
+\<br/>
 
-**An end-to-end Business Analytics & A/B Testing Project**
+\<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge\&logo=scipy\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge\&logo=plotly\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Git%20%26%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Git%20%26%20GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+
+\<br/>
+
+**An End-to-End Business Analytics & A/B Testing Project**
 
 \</div>
 
@@ -16,201 +30,231 @@
 
 ## 📌 Project Overview
 
-Does offering Free Delivery actually increase business profitability?
+Does offering Free Delivery actually improve business profitability?
 
-Free Delivery can encourage customers to place more orders, but increased order volume does not necessarily translate into higher profits.
+Food delivery platforms frequently use free delivery promotions to attract customers and increase order volume. However, higher order volume does not necessarily translate into higher profitability.
 
-This project evaluates a Free Delivery experiment for a food delivery platform to understand its impact on customer behaviour, order growth, and contribution margin.
-
-Using **SQL, Python, statistical testing, and Streamlit**, the project compares a Control group against a Free Delivery Treatment group across multiple business metrics, cities, and dayparts.
-
-## 🎯 Business Problem
-
-The business introduced a Free Delivery strategy to encourage customer activity, particularly during late-night hours.
-
-However, the business needs to answer an important question:
-
-**Is the additional order volume generated by Free Delivery sufficient to justify its impact on contribution margin?**
+This project evaluates the impact of a Free Delivery experiment on customer behaviour and business performance using SQL, Python, statistical analysis, and an interactive Streamlit dashboard.
 
 The analysis focuses on:
 
 - Customer conversion and ordering behaviour.
-- Overall delivered order growth.
-- Night-time ordering behaviour (00:00–03:59 IST).
-- Contribution margin and unit economics.
-- Differences in performance across cities.
+- Overall and night-time order growth.
+- Contribution margin and profitability.
+- City-wise experiment performance.
+- Statistical significance of observed differences.
+
+## 🎯 Business Problem
+
+The business wants to understand whether offering Free Delivery is an effective growth strategy.
+
+The key business questions are:
+
+1. Does Free Delivery increase customer ordering activity?
+2. Does it encourage more night-time orders?
+3. Does the increase in order volume compensate for the additional delivery-related costs?
+4. How does the experiment perform across different cities?
+5. Should the business continue offering Free Delivery?
+
+The objective is to identify whether Free Delivery creates sustainable growth or increases order volume at the expense of profitability.
 
 ## 🧪 Experiment Design
 
-| Parameter                | Details                      |
-| ------------------------ | ---------------------------- |
-| Experiment Type          | A/B Test                     |
-| Control Group            | Standard delivery experience |
-| Treatment Group          | Free Delivery                |
-| Total Assigned Customers | 42,000                       |
-| Control Customers        | 20,902                       |
-| Treatment Customers      | 21,098                       |
-| Assignment Date          | 28 September 2026            |
-| Analysis Cutoff          | 23 November 2026 (exclusive) |
-| Statistical Unit         | Customer                     |
+An A/B testing approach was used to compare two customer groups.
 
-The analysis follows an **Intention-to-Treat (ITT)** approach.
+| Parameter               | Details                      |
+| ----------------------- | ---------------------------- |
+| Experiment Type         | A/B Test                     |
+| Control Group           | Standard Delivery            |
+| Treatment Group         | Free Delivery                |
+| Total Customers         | 42,000                       |
+| Control Customers       | 20,902                       |
+| Free Delivery Customers | 21,098                       |
+| Assignment Date         | 28 September 2026            |
+| Analysis Cutoff         | 23 November 2026 (exclusive) |
+| Statistical Unit        | Customer                     |
 
-All assigned customers are retained in the analysis, including customers who placed zero orders. This avoids analysing only customers who actually placed orders.
+### Experimental Approach
 
-## 🛠️ Tech Stack
+- Customers were assigned to either Control or Free Delivery groups.
+- All assigned customers were included in the analysis, including customers who placed zero orders.
+- Only orders placed on or after the customer's experiment assignment were considered.
+- Customer-level metrics were used for the primary experiment evaluation.
+- An Intention-to-Treat (ITT) approach was followed.
 
-| Technology   | Application                                             |
-| ------------ | ------------------------------------------------------- |
-| MySQL        | Data cleaning, joins, CTEs, views and business analysis |
-| Python       | Analytical workflows and statistical calculations       |
-| Pandas       | Data manipulation and aggregation                       |
-| NumPy        | Numerical calculations                                  |
-| SciPy        | Welch's t-tests                                         |
-| Plotly       | Interactive charts and visualizations                   |
-| Streamlit    | Interactive dashboard development                       |
-| Git & GitHub | Version control and project hosting                     |
+This ensures that the analysis evaluates the impact of the experiment on all assigned customers rather than only customers who placed orders.
 
-## 💰 Contribution Margin & Unit Economics
+## 🛠️ Technology Stack
 
-The project evaluates profitability using contribution margin rather than relying only on Gross Merchandise Value (GMV) or order volume.
+| Technology   | Purpose                                                         |
+| ------------ | --------------------------------------------------------------- |
+| MySQL        | Data cleaning, transformation, joins, aggregations and analysis |
+| Python       | Data analysis and statistical calculations                      |
+| Pandas       | Data manipulation and processing                                |
+| NumPy        | Numerical operations                                            |
+| SciPy        | Statistical hypothesis testing                                  |
+| Plotly       | Interactive visualizations                                      |
+| Streamlit    | Interactive dashboard development                               |
+| Git & GitHub | Version control and project management                          |
 
-**Platform Revenue**
+## 💰 Contribution Margin Methodology
 
-[
-(\text{GMV} - \text{Discount}) \times 22%
+A major objective of this project is to evaluate profitability rather than looking only at order growth.
 
-- \text{Delivery Fee}
-  ]
+Contribution Margin was calculated using the following approach:
 
-**Contribution Margin**
+### 1. Platform Revenue
 
-[
-\text{Platform Revenue}
+Platform Revenue = (GMV - Discount) × 22% + Delivery Fee
 
-- \text{Rider Cost}
-- \text{Packaging Cost}
-  ]
+### 2. Contribution Margin
 
-Business assumptions:
+Contribution Margin = Platform Revenue - Rider Cost - Packaging Cost
 
-- Platform commission: 22%.
-- Packaging cost: ₹7 per delivered order.
-- Rider cost: Based on the applicable order-hour cost.
-- Night period: 00:00–03:59 IST.
-- Day period: 04:00–23:59 IST.
-- Night store fixed costs: Accounted for separately in the SQL analysis.
+### Cost Assumptions
 
-Only delivered orders contribute order-level revenue and contribution margin.
+| Component           | Calculation               |
+| ------------------- | ------------------------- |
+| Platform Commission | 22% of GMV after discount |
+| Delivery Fee        | Added to platform revenue |
+| Rider Cost          | Based on order-hour       |
+| Packaging Cost      | ₹7 per delivered order    |
+| Night Period        | 12:00 AM – 03:59 AM       |
+| Day Period          | 04:00 AM – 11:59 PM       |
 
-## 📊 Key Results & Business Findings
+Night-time store fixed costs were accounted for separately in the SQL analysis rather than being deducted again from the order-level contribution margin.
 
-The following table shows the relative change in Free Delivery compared with the Control group.
+## 📊 Key Findings
 
-| Metric                                 | Free Delivery Impact |
-| -------------------------------------- | -------------------: |
-| Delivered Orders per Customer          |            🟢 +3.17% |
-| Night Orders per Customer              |           🟢 +14.86% |
-| Total Contribution Margin per Customer |            🔴 -2.01% |
-| Night Contribution Margin per Customer |           🔴 -30.96% |
+The experiment revealed an important trade-off between order growth and profitability.
 
-### Statistical Analysis
+### Customer-Level Performance
 
-Customer-level metrics were compared using Welch's independent two-sample t-test.
+| Metric                      | Control | Free Delivery |
+| --------------------------- | ------: | ------------: |
+| Delivered Orders / Customer |  4.0714 |        4.2006 |
+| Night Orders / Customer     |  0.6501 |        0.7467 |
+| Total CM / Customer         | ₹371.84 |       ₹364.37 |
+| Night CM / Customer         |  ₹40.30 |        ₹27.82 |
 
-**1. Total Contribution Margin per Customer**
+### Impact of Free Delivery
 
-- Control: ₹371.84
-- Free Delivery: ₹364.37
-- Difference: -₹7.47
-- p-value: 0.0204
-- Bootstrap 95% confidence interval: approximately [-₹13.87, -₹1.18]
+| Metric                      |  Impact |
+| --------------------------- | ------: |
+| Delivered Orders / Customer |  +3.17% |
+| Night Orders / Customer     | +14.86% |
+| Total CM / Customer         |  -2.01% |
+| Night CM / Customer         | -30.96% |
 
-The decrease is statistically significant at the 5% level.
+### Key Business Observation
 
-**2. Night Contribution Margin per Customer**
+Free Delivery increased customer ordering activity, particularly during night hours.
 
-- Control: ₹40.30
-- Free Delivery: ₹27.82
-- Difference: -₹12.48
+However, the additional order volume did not translate into better contribution margin per customer.
 
-**3. Order Activity**
+The treatment group generated more delivered orders but lower overall contribution margin per customer.
 
-- Delivered orders per customer increased from 4.0714 to 4.2006.
-- Night orders per customer increased from 0.6501 to 0.7467.
+## 📈 Statistical Analysis
 
-The order activity metrics showed statistically significant differences in the unadjusted tests.
+Welch's Independent Two-Sample T-Test was used to compare customer-level metrics between Control and Free Delivery groups.
 
-**Statistical note:** Four primary comparisons were examined. The reported secondary p-values are not adjusted for multiple testing, so those findings should be interpreted as exploratory.
+### Primary Metric: Total Contribution Margin per Customer
 
-## 🌃 Day vs Night Analysis
+| Metric           |            Result |
+| ---------------- | ----------------: |
+| Control Mean     |           ₹371.84 |
+| Treatment Mean   |           ₹364.37 |
+| Difference       |            -₹7.47 |
+| P-value          |            0.0204 |
+| Bootstrap 95% CI | [-₹13.87, -₹1.18] |
 
-A key part of this project is understanding whether Free Delivery affects night-time economics differently from regular daytime operations.
+**Interpretation:**
 
-The analysis separates performance into:
+The p-value is below the 0.05 significance threshold, indicating a statistically significant decrease in total contribution margin per customer in the Free Delivery group.
 
-- **Night:** 00:00–03:59 IST
-- **Day:** 04:00–23:59 IST
+The bootstrap confidence interval also remains below zero.
 
-The results indicate that Free Delivery increased night ordering activity, but night contribution margin per customer declined substantially.
+### Statistical Considerations
 
-This highlights why businesses should evaluate order growth alongside delivery costs and contribution margin.
+- Customer-level observations were used as the statistical unit.
+- Welch's t-test was used without assuming equal group variances.
+- Four customer-level metrics were examined.
+- Secondary comparisons use unadjusted p-values and should be interpreted as exploratory.
+- City-wise comparisons are descriptive and were not independently tested for statistical significance.
+
+## 🌙 Day vs Night Analysis
+
+The experiment showed different patterns across day and night periods.
+
+**Daytime:**
+
+- Free Delivery increased overall delivered orders.
+- Daytime contribution margin per customer was slightly higher in the treatment group.
+
+**Night-time:**
+
+- Night orders per customer increased by approximately 14.86%.
+- Night contribution margin per customer decreased by approximately 30.96%.
+- Increased night-time ordering did not translate into improved night-time profitability.
+
+This highlights why businesses should evaluate order growth and contribution margin together.
 
 ## 🏙️ City-wise Analysis
 
-The experiment is also evaluated across four cities:
+The experiment was also evaluated across four cities:
 
 - Bengaluru
 - Gurugram
 - Hyderabad
 - Mumbai
 
-Customer-level city assignment is used for calculating conversion denominators, ensuring that customers with zero orders are not excluded.
-
-The dashboard compares:
+The city-level analysis compares:
 
 - Customer conversion.
 - Night customer conversion.
-- Delivered order volume.
+- Delivered orders.
 - Total contribution margin per customer.
 - Night contribution margin per customer.
+- Day contribution margin per customer.
 
-**Note:** City-wise comparisons are descriptive. They are not presented as statistically significant city-level treatment effects.
+City-level customer denominators were derived from assigned customers rather than only customers who placed orders.
+
+This helps preserve the correct experiment population when comparing customer conversion.
+
+*Note: City-level results are descriptive comparisons and should not be interpreted as statistically significant treatment effects.*
 
 ## 💡 Business Recommendations
 
-The results suggest that Free Delivery increases customer activity, but the improvement in order volume comes with a reduction in contribution margin.
+Based on the experiment findings:
 
-Based on the findings:
+1. **Avoid blanket Free Delivery:** The overall contribution margin per customer declined in the treatment group.
 
-1. Avoid implementing blanket Free Delivery without evaluating its profitability.
-2. Explore targeted Free Delivery campaigns for selected customer segments.
-3. Test minimum basket-value requirements.
-4. Evaluate night-time promotions separately.
-5. Run another controlled experiment to identify an incentive strategy that balances customer activity and profitability.
+2. **Explore targeted promotions:** Consider offering Free Delivery to selected customer segments rather than the entire customer base.
 
-**Key takeaway:** More orders do not always mean more profit. Business decisions should consider customer behaviour and contribution margin together.
+3. **Test minimum basket values:** Evaluate whether minimum order values can help offset delivery-related costs.
 
-## 📈 Interactive Streamlit Dashboard
+4. **Review night-time economics:** Night-time order growth was accompanied by a substantial decline in contribution margin per customer.
 
-Explore the complete analysis through the interactive dashboard.
+5. **Run further experiments:** Test different promotional conditions and evaluate their impact on both customer behaviour and profitability.
 
-\<div align="center">
+The objective should be to achieve profitable order growth rather than simply maximizing order volume.
 
-\<a href="[https://zippto-night-owl-analysis-26.streamlit.app/](https://zippto-night-owl-analysis-26.streamlit.app/)">   \<img src="[https://img.shields.io/badge/OPEN_LIVE_DASHBOARD-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/OPEN_LIVE_DASHBOARD-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" alt="Open Live Dashboard"/> \</a>
+## 📊 Interactive Streamlit Dashboard
 
-\</div>
+The project includes an interactive dashboard built using Streamlit and Plotly.
+
+[**🚀 Open Live Dashboard**](https://zippto-night-owl-analysis-26.streamlit.app/)
 
 ### Dashboard Sections
 
-| Section                | Description                                                     |
-| ---------------------- | --------------------------------------------------------------- |
-| Executive Overview     | Overall experiment performance and key business KPIs            |
-| Experiment Performance | Control vs Free Delivery comparison                             |
-| Day vs Night Analysis  | Customer activity and profitability across dayparts             |
-| City-wise Analysis     | City-level conversion, order and contribution margin comparison |
+| Section                | Description                                          |
+| ---------------------- | ---------------------------------------------------- |
+| Executive Overview     | Overall experiment performance and key business KPIs |
+| Experiment Performance | Control vs Free Delivery comparison                  |
+| Day vs Night Analysis  | Comparison of daytime and night-time performance     |
+| City-wise Analysis     | City-level customer and profitability metrics        |
 
-## 🗂️ Project Structure
+## 📁 Project Structure
 
 ```text
 zippto-night-owl/
@@ -228,67 +272,77 @@ zippto-night-owl/
 │       ├── sql04_customer_level_experiment_3.csv
 │       └── city_level_experiment.csv
 │
-├── notebooks/
-│
-├── outputs/
-│
 ├── sql/
+│   ├── 01_data_cleaning.sql
+│   ├── 02_data_exploration.sql
+│   ├── 03_unit_economics.sql
+│   └── 04_experiment_analysis.sql
+|   └── 05_city_level_dashboard_export.sql 
 │
-└── screenshots/
+└── notebooks/
 ```
+
+*The structure above represents the intended project organization. Keep only folders and files that actually exist in the repository, and update filenames if your local names differ.*
 
 ## ⚙️ Run Locally
 
-**1. Clone the repository**
+Follow these steps to run the dashboard on your local machine.
+
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/Dhairya-v72/zippto-night-owl.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
 cd zippto-night-owl
 ```
 
-**2. Create and activate a virtual environment**
+### 3. Create a Virtual Environment
 
 ```bash
 python -m venv .venv
+```
+
+### 4. Activate the Environment
+
+For Windows:
+
+```bash
 .venv\Scripts\activate
 ```
 
-**3. Install dependencies**
+### 5. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-**4. Launch the Streamlit dashboard**
+### 6. Run the Streamlit Dashboard
 
 ```bash
 streamlit run app.py
 ```
 
-## 🚀 Deployment
-
-The interactive dashboard is deployed using Streamlit Community Cloud and connected to the GitHub repository.
-
-**Live Application:**
-[https://zippto-night-owl-analysis-26.streamlit.app/](https://zippto-night-owl-analysis-26.streamlit.app/)
+The dashboard will open in your browser.
 
 ## 👨‍💻 Author
 
 **Dhairya Vishwakarma**
 
-B.Tech, Chemical Engineering
+B.Tech – Chemical Engineering
 Motilal Nehru National Institute of Technology (MNNIT), Allahabad
 
 - GitHub: [Dhairya-v72](https://github.com/Dhairya-v72)
 - Project Repository: [zippto-night-owl](https://github.com/Dhairya-v72/zippto-night-owl)
-- Live Dashboard: [Streamlit App](https://zippto-night-owl-analysis-26.streamlit.app/)
+- Live Dashboard: [Delivery Growth & Profitability](https://zippto-night-owl-analysis-26.streamlit.app/)
 
 ---
 
 \<div align="center">
 
-**Built with SQL, Python & Streamlit**
-
-*Turning business data into actionable insights.*
+**If you found this project interesting, consider giving it a ⭐**
 
 \</div>
